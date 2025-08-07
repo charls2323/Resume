@@ -1,0 +1,83 @@
+#profilePic{
+    width:160px;
+    height: 160px;
+    float: right;
+    margin-right: 4%;
+    border: 10px solid;
+    display: block;
+}
+#profileName{
+    font-size: 50px;
+    margin-top: 2%;
+    margin-left: 2%;
+}
+#profileDesc{
+    font-size: 40px;
+    margin-left: 2%;
+    margin-top: 0%;
+    margin-bottom: 5%;
+}
+.mainBody{
+    background-color: greenyellow;
+}
+.aboutDiv{
+    background-color: green;
+    text-align: center;
+}
+.aboutH2{
+    font-size: 30px;
+}
+.aboutDesc{
+    font-size: 18px;
+}
+.educSkillsDiv{
+    display: flex;
+    flex-direction: row;
+}
+.educDiv{
+    padding-left: 1%;
+    width: 50%;
+    height: 100%;
+}
+#educH2{
+    font-size: 30x;
+}
+#educCourse{
+    font-style: italic;
+}
+.skillsDiv{
+    padding-right: 1%;
+    padding-left: 1%;
+    width: 50%;
+}
+.projectExperinceDiv{
+    text-align: center;
+}
+#projH2{
+    text-align: center;
+}
+.contactDiv{
+    text-align: center;
+}
+.commentDiv{
+    font-size: large;
+    text-align: center;
+}
+
+dt{
+    font-size: 20px;
+    font-weight: bold;
+}
+dd{
+    font-size: 18px;
+}
+li{
+    font-size: 18px;
+}
+body{
+    background-color:red;
+    font-family: Arial; 
+}
+div{
+    border: solid;
+}
